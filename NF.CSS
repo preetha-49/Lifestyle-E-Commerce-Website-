@@ -1,0 +1,10 @@
+body{
+    ct.beginpath();
+            ct.moveTo(20,20);
+            ct.fillStyle='saffron';
+            fillRect(20,20,60,40);
+            ct.fillStyle='white';
+            fillRect(20,60,60,60);
+            ct.fillStyle='green';
+            fillRect(20,80,60,80);
+}
